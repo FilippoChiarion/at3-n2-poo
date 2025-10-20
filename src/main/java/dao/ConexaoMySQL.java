@@ -6,9 +6,9 @@ import java.sql.SQLException;
 
 public class ConexaoMySQL implements ConexaoBD{
 
-    private static final String URL = "jdbc:mysql://localhost:3307/ecommerce";
+    private static final String URL = "jdbc:mysql://localhost:3306/ecommerce";
     private static final String USUARIO = "root";
-    private static final String SENHA = "catolica";
+    private static final String SENHA = "";
     @Override
     public Connection obterConexao() throws Exception {
         try{
